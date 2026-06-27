@@ -1,0 +1,32 @@
+{
+  "window.title": "📰 blog-curator — ${activeEditorShort}${separator}${rootName}",
+
+  "workbench.colorCustomizations": {
+    "titleBar.activeBackground": "#5B2D8F",
+    "titleBar.activeForeground": "#FFFFFF",
+    "titleBar.inactiveBackground": "#3F1F66",
+    "titleBar.inactiveForeground": "#CFCFCF",
+    "activityBar.background": "#5B2D8F",
+    "activityBar.foreground": "#FFFFFF",
+    "activityBar.inactiveForeground": "#CFCFCF",
+    "activityBarBadge.background": "#FFB300",
+    "activityBarBadge.foreground": "#000000",
+    "statusBar.background": "#5B2D8F",
+    "statusBar.foreground": "#FFFFFF",
+    "statusBar.noFolderBackground": "#5B2D8F"
+  },
+
+  "python.defaultInterpreterPath": "${workspaceFolder}/venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true,
+    "venv": true
+  },
+
+  "search.exclude": {
+    "venv": true,
+    "logs": true
+  }
+}

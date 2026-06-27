@@ -18,8 +18,11 @@ logs/
 *.log
 
 # IDE
-.vscode/
 .idea/
+
+# Override global .gitignore — track VSCode workspace settings for this project
+!.vscode/
+!.vscode/settings.json
 *.swp
 *.swo
 
